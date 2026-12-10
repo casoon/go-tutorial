@@ -21,6 +21,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
 
       # Project repos have no package.json at the root, so the pnpm version is set here.
       - uses: pnpm/action-setup@v6
